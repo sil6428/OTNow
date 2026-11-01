@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://chromewebstore.google.com/detail/otnow/ekaachncjiajgiikgikhpafcnepompkn"><img alt="Install from the Chrome Web Store" src="https://img.shields.io/badge/Chrome_Web_Store-Install_OTNow-0b57d0?logo=googlechrome&amp;logoColor=white"></a>
-    <a href="docs/FIREFOX_RELEASE.md"><img alt="Firefox version submitted" src="https://img.shields.io/badge/Firefox-Submitted_for_review-ff7139?logo=firefoxbrowser&amp;logoColor=white"></a>
+    <a href="https://addons.mozilla.org/en-US/firefox/addon/otnow/"><img alt="Install from Firefox Add-ons" src="https://img.shields.io/badge/Firefox-Install_OTNow-ff7139?logo=firefoxbrowser&amp;logoColor=white"></a>
     <a href="https://ko-fi.com/sil6428"><img alt="Support OTNow on Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support_OTNow-ff5e5b?logo=kofi&amp;logoColor=white"></a>
   </p>
 
@@ -72,9 +72,9 @@ After installing, sign in to [Ontario Tech Canvas](https://learn.ontariotechu.ca
 
 ### Firefox
 
-An initial OTNow 1.6.0 package was submitted to Mozilla Add-ons on October 14, 2026. The corrected 1.6.1 candidate includes the final notification-sync fix and supersedes that package. The Firefox build uses the same feature source as Chrome and Firefox's native sidebar. A public install link will be added only after Mozilla publishes the signed build and it passes a final installation test.
+**[Install OTNow from Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/otnow/).** Mozilla currently serves the signed 1.6.0 release. The Firefox build uses the same feature source as Chrome and opens in Firefox's native sidebar.
 
-Follow progress in the [Firefox release record](docs/FIREFOX_RELEASE.md).
+Release and packaging details remain documented in the [Firefox release record](docs/FIREFOX_RELEASE.md).
 
 <details>
 <summary><strong>Manual installation from GitHub</strong></summary>
@@ -183,7 +183,7 @@ Pushing a tag that matches both browser manifest versions, such as `v1.6.1`, val
 
 ## Status and attribution
 
-GitHub provides the transparent manual OTNow 1.6.1 release. The Chrome Web Store continues to serve 1.5.0 until the public Canvas-item milestone reaches 1,000 or Mozilla approves the corrected Firefox package. Firefox should not be described as available until its signed listing is live and passes a final installation test.
+OTNow is publicly available across both supported browser families: the Chrome Web Store serves 1.6.1 for Chrome, Brave, Edge, and other Chromium-based browsers, while Firefox Add-ons serves the signed 1.6.0 release. GitHub also provides the transparent manual 1.6.1 release.
 
 OTNow is not affiliated with or endorsed by Ontario Tech University or Instructure. The product direction was inspired in part by [WATnow](https://github.com/EricJujianZou/watnow), an MIT-licensed deadline-panel project for Brightspace schools.
 
